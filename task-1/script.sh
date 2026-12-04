@@ -1,9 +1,4 @@
 #!/bin/bash
-
-STUDENT=$(whoami)
-HOSTNAME=$(hostname)
-DATE=$(date)
-
-echo "Analyst: $STUDENT"
-echo "Machime: $HOSTNAME"
-echo "Date: $DATE"
+echo "Analyst: $(whoami)"
+echo "Machime: $(hostname)"
+echo "Date: $(date)" 
