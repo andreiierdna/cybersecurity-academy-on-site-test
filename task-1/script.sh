@@ -1,4 +1,4 @@
 #!/bin/bash
 echo "Analyst: $(whoami)"
-echo "Machime: $(hostname)"
+echo "Machine: $(hostname)"
 echo "Date: $(date)" 
